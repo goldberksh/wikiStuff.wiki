@@ -1,0 +1,17 @@
+1. ~Create master SSH keypair~
+2. Create a root CA authrity
+
+3. On hyper0 or hyper1 ... install mongo, speak with Pras > should be a vm host on hyperX server, with mongoDb instance
+4. Printers.conf/ppd's for all ubuntu 14.04 >> document
+5. **BGprinter0.ber...com** , scan to email - LDAP or any other directory import. Pitsburgh has an ldap server. 
+
+Printers run bg0-6
+Printer login:
+user: admin/root
+standard pass: " the classic"
+
+Infostructure website
+https://github.com/berkshiregrey/bg_infrastructure/wiki
+
+initramfs: https://billing.flokinet.is/index.php?rp=%2Fknowledgebase%2F14%2FRemote-unlock-encrypted-LVM.html
+
