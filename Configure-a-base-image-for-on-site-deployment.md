@@ -1,4 +1,6 @@
-`#!/bin/bash
-echo test'
+`/bin/bash`
+
+`echo test`
+`ls -l /`
 
 
