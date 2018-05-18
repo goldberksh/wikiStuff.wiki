@@ -3,7 +3,7 @@
 
 3. On hyper0 or hyper1 ... install mongo, speak with Pras > should be a vm host on hyperX server, with mongoDb instance
 4. Printers.conf/ppd's for all ubuntu 14.04 >> document
-5. **BGprinter0.ber...com** , scan to email - LDAP or any other directory import. Pitsburgh has an ldap server. 
+5. **BGprinter0.ber...com** , scan to email - LDAP or any other directory import. Using Office365 as LDAP server. 
 
 Printers run bg0-6
 Printer login:
