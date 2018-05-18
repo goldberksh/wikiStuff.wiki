@@ -15,5 +15,6 @@ standard pass: " the classic"
 Infostructure website
 https://github.com/berkshiregrey/bg_infrastructure/wiki
 
-* initramfs, boot with static IP and ssh: https://billing.flokinet.is/index.php?rp=%2Fknowledgebase%2F14%2FRemote-unlock-encrypted-LVM.html - not example IP is wrong, format is  [link](IP=192.168.0.10::192.168.0.1:255.255.255.0:eugenemdavis.com:eth0) (hostname is optional).
+* initramfs, boot with static IP and ssh: [link](https://billing.flokinet.is/index.php?rp=%2Fknowledgebase%2F14%2FRemote-unlock-encrypted-LVM.html) - not example IP is wrong, format is  
+`IP=192.168.0.10::192.168.0.1:255.255.255.0:eugenemdavis.com:eth0 `(hostname is optional).
 
