@@ -15,6 +15,11 @@
 location:
 * bg0 (HP 577 DW), behind reception
 * bg1 - Boston common, beneath the large display
+* bg2 - a Samsung M283x Series, same as bg1, **location unknown**
+* bg3 Brother HL-3140CW **location unknown**
+
+
+
 
 * Infostructure website https://github.com/berkshiregrey/bg_infrastructure/wiki
 
