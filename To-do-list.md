@@ -7,13 +7,12 @@
 6. Encryption methods for running docker containers
 
 
-Printers run bg0-6
-Printer login:
-user: admin/root
-standard pass: " the classic"
+*Printers run bg0-6
+ Printer login:
+ user: admin/root
+ standard pass: " the classic"
 
-Infostructure website
-https://github.com/berkshiregrey/bg_infrastructure/wiki
+*Infostructure website https://github.com/berkshiregrey/bg_infrastructure/wiki
 
 * initramfs, boot with static IP and ssh: [link](https://billing.flokinet.is/index.php?rp=%2Fknowledgebase%2F14%2FRemote-unlock-encrypted-LVM.html) - **bote**: example IP is wrong, format is  
 `IP=192.168.0.10::192.168.0.1:255.255.255.0:eugenemdavis.com:eth0 `(hostname is optional).
