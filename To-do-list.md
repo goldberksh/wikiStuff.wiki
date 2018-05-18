@@ -1,5 +1,5 @@
 1. ~Create master SSH keypair~
-2. Create a root CA authrity https://datacenteroverlords.com/2012/03/01/creating-your-own-ssl-certificate-authority/
+2. Create a root CA authrity [link](https://datacenteroverlords.com/2012/03/01/creating-your-own-ssl-certificate-authority/)
 
 3. On hyper0 or hyper1 ... install mongo, speak with Pras > should be a vm host on hyperX server, with mongoDb instance
 4. Printers.conf/ppd's for all ubuntu 14.04 >> document
@@ -15,5 +15,5 @@ standard pass: " the classic"
 Infostructure website
 https://github.com/berkshiregrey/bg_infrastructure/wiki
 
-* initramfs, boot with static IP and ssh: https://billing.flokinet.is/index.php?rp=%2Fknowledgebase%2F14%2FRemote-unlock-encrypted-LVM.html - not example IP is wrong, format is  'IP=192.168.0.10::192.168.0.1:255.255.255.0:eugenemdavis.com:eth0' (hostname is optional).
+* initramfs, boot with static IP and ssh: https://billing.flokinet.is/index.php?rp=%2Fknowledgebase%2F14%2FRemote-unlock-encrypted-LVM.html - not example IP is wrong, format is  [link](IP=192.168.0.10::192.168.0.1:255.255.255.0:eugenemdavis.com:eth0) (hostname is optional).
 
