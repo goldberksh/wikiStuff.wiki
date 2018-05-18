@@ -12,6 +12,9 @@
  user: admin/root
  standard pass: " the classic"
 
+location:
+* bg1 - Boston common, beneath the large display
+
 * Infostructure website https://github.com/berkshiregrey/bg_infrastructure/wiki
 
 * initramfs, boot with static IP and ssh: [link](https://billing.flokinet.is/index.php?rp=%2Fknowledgebase%2F14%2FRemote-unlock-encrypted-LVM.html) - **bote**: example IP is wrong, format is  
