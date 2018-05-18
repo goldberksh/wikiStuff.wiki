@@ -1,5 +1,5 @@
 1. ~Create master SSH keypair~
-2. Create a root CA authrity
+2. Create a root CA authrity https://datacenteroverlords.com/2012/03/01/creating-your-own-ssl-certificate-authority/
 
 3. On hyper0 or hyper1 ... install mongo, speak with Pras > should be a vm host on hyperX server, with mongoDb instance
 4. Printers.conf/ppd's for all ubuntu 14.04 >> document
