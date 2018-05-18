@@ -13,6 +13,7 @@
  standard pass: " the classic"
 
 location:
+* bg0 (HP 577 DW), behind reception
 * bg1 - Boston common, beneath the large display
 
 * Infostructure website https://github.com/berkshiregrey/bg_infrastructure/wiki
