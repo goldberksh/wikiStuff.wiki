@@ -17,9 +17,12 @@ location:
 * bg1 - Boston common, beneath the large display
 * bg2 - a Samsung M283x Series, same as bg1, **location unknown**
 * bg3 Brother HL-3140CW **location unknown**
+* bg4 Brother MFC-L2700DW **location unknown**
+* bg5 not available online, does not respond to ping
+* bg6 a Samsung M283x Series, same as bg1, **location unknown**
 
 
-
+Misc:
 
 * Infostructure website https://github.com/berkshiregrey/bg_infrastructure/wiki
 
