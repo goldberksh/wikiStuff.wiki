@@ -3,23 +3,24 @@
 
 3. ~On hyper0 or hyper1 ... install mongo, speak with Pras > should be a vm host on hyperX server, with mongoDb instance~
 4. Printers.conf/ppd's for all ubuntu 14.04 >> document
+   * Started work with "Printer_Setup" VM.
 5. **BGprinter0.ber...com** , scan to email - LDAP or any other directory import. Using Office365 as LDAP server. 
-6. Encryption methods for running docker containers
-
-
+   * I need a log from the ldaps server, the HP printer does not provide any error logging. 
 * Printers run bg0-6
- Printer login:
+* Printer login:
  user: admin/root
  standard pass: " the classic"
+* locations:
+  1. bg0 (HP 577 DW), behind reception
+  2. bg1 - Boston common, beneath the large display
+  3.  bg2 - a Samsung M283x Series, same as bg1, **location unknown**
+  4. bg3 Brother HL-3140CW **location unknown**
+  5.  bg4 Brother MFC-L2700DW **location unknown**
+  6. bg5 not available online, does not respond to ping
+  7. bg6 a Samsung M283x Series, same as bg1, **location unknown**
 
-location:
-* bg0 (HP 577 DW), behind reception
-* bg1 - Boston common, beneath the large display
-* bg2 - a Samsung M283x Series, same as bg1, **location unknown**
-* bg3 Brother HL-3140CW **location unknown**
-* bg4 Brother MFC-L2700DW **location unknown**
-* bg5 not available online, does not respond to ping
-* bg6 a Samsung M283x Series, same as bg1, **location unknown**
+6. Encryption methods for running docker containers
+
 
 
 Misc:
