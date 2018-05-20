@@ -6,3 +6,11 @@ In order to add printers in a sane and durable way:
 * Printers run bg0-6
 * Printer login: **user:** admin/root pass: **site standard**
 
+* locations:
+  1. bg0 (HP 577 DW), behind reception
+  2. bg1 - Boston common, beneath the large display **Samsung M283x**
+  3.  bg2 - a Samsung M283x Series, same as bg1, **location unknown**
+  4. bg3 Brother HL-3140CW **location unknown**
+  5.  bg4 Brother MFC-L2700DW **location unknown**
+  6. bg5 not available online, does not respond to ping
+  7. bg6 a Samsung M283x Series, same as bg1, **location unknown**
