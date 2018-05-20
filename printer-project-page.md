@@ -14,3 +14,5 @@ In order to add printers in a sane and durable way:
   5.  bg4 Brother MFC-L2700DW **location unknown**
   6. bg5 not available online, does not respond to ping
   7. bg6 a Samsung M283x Series, same as bg1, **location unknown**
+
+### ## # Samsung M283x printers
