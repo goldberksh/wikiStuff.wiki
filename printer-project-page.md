@@ -11,8 +11,8 @@ In order to add printers in a sane and durable way:
   2. bg1 - Boston common, beneath the large display **Samsung M283x**
   3.  bg2 - a Samsung M283x Series, same as bg1, **location unknown**
   4. bg3 Brother HL-3140CW **location unknown**
-  5.  bg4 Brother MFC-L2700DW **location unknown**
-  6. bg5 not available online, does not respond to ping
+  5.  bg4 Brother MFC-L2700DW **location unknown** **This is a private printer, no driver work is required"
+  6. bg5 not available online, does not respond to ping **This is the plotter, no driver work is required"
   7. bg6 a Samsung M283x Series, same as bg1, **location unknown**
 
 ### Samsung M283x printers
@@ -31,3 +31,4 @@ Running these commands seems to installed the printer correctly
 `sudo cp x86_64/rastertospl /opt/smfp-common/printer/bin/`
 
 `ln -s /opt/smfp-common/printer/bin/rastertospl /usr/lib/cups/filter/rastertospl`
+
