@@ -24,3 +24,6 @@ installs the printer drivers required in order to make the 283x's drivers show u
 What needs to be tested:
 * Does running the above command indeed provide the m283x option in the GUI. 
 * After the above works, does running the above command and copying the ppd and the printers.conf stanza allow for using the printer ?
+
+`sudo cp x86_64/rastertospl /opt/smfp-common/printer/bin/`
+`ln -s /opt/smfp-common/printer/bin/rastertospl /usr/lib/cups/filter/rastertospl`
