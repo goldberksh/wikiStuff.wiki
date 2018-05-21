@@ -20,7 +20,11 @@ from the uld packages, (stored in gold-laptop:/usr/src/samsungPrinter/uld_v1.00.
 
 `sudo sh ./noarch/package_install.sh printer-meta `
 
-the issue left with the above command - there's still user input required regarding firewall installation, we need to get rid of that output. 
+commenting the section  # Setup firewall support in file
+
+`noarch/security.pkg`
+
+mutes the firewall user input, and moves forward with the installation of the driver package. 
 
 Running these commands seems to installed the printer correctly
 
