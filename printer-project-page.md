@@ -15,4 +15,8 @@ In order to add printers in a sane and durable way:
   6. bg5 not available online, does not respond to ping
   7. bg6 a Samsung M283x Series, same as bg1, **location unknown**
 
-### ## # Samsung M283x printers
+### Samsung M283x printers
+from the uld packages, it seems that running 'sudo sh ./noarch/package_install.sh printer-meta' installs the printer drivers required in order to make the 283x's drivers show up in the GUI "add printer". 
+What needs to be tested:
+* Does running the above command indeed provide the m283x option in the GUI. 
+* After the above works, does running the above command and copying the ppd and the printers.conf stanza allow for using the printer ?
