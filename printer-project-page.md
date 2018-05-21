@@ -17,6 +17,7 @@ In order to add printers in a sane and durable way:
 
 ### Samsung M283x printers
 from the uld packages, (stored in gold-laptop:/usr/src/samsungPrinter/uld_v1.00.36_00.91.tar.gz) it seems that running 
+
 `sudo sh ./noarch/package_install.sh printer-meta `
 
 installs the printer drivers required in order to make the 283x's drivers show up in the GUI "add printer". 
