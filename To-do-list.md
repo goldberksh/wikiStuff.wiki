@@ -10,6 +10,7 @@
    * I need a log from the ldaps server, the HP printer does not provide any error logging. 
 
 6. Encryption methods for running docker containers
+    * email was sent to Kyle, Pras was cc'ed, with initial offer to consider encrypted home directory.
 
 7. Ben - asked for a password solution for mongoDB
 
