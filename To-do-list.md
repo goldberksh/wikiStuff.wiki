@@ -4,8 +4,7 @@
 
 3. ~On hyper0 or hyper1 ... install mongo, speak with Pras > should be a vm host on hyperX server, with mongoDb instance~
 
-4. Printers.conf/ppd's for all ubuntu 14.04 >> document
-   * Started work with "Printer_Setup" VM. See more notes on [[printer project page]]
+4. ~Printers.conf/ppd's for all ubuntu 14.04 >> document See more notes on [[printer project page]]~
 
 5. **BGprinter0.ber...com** , scan to email - LDAP or any other directory import. Using Office365 as LDAP server. 
    * I need a log from the ldaps server, the HP printer does not provide any error logging. 
