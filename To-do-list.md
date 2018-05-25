@@ -6,8 +6,9 @@
 
 4. ~Printers.conf/ppd's for all ubuntu 14.04 >> document See more notes on [[printer project page]]~
 
-5. **BGprinter0.ber...com** , scan to email - LDAP or any other directory import. Using Office365 as LDAP server. 
-   * I need a log from the ldaps server, the HP printer does not provide any error logging. 
+5. ~**BGprinter0.ber...com** , scan to email - LDAP or any other directory import. Using Office365 as LDAP server.~ 
+
+  ~* I need a log from the ldaps server, the HP printer does not provide any error logging.~
 
 6. Encryption methods for running docker containers
     * email was sent to Kyle, Pras was cc'ed, with initial offer to consider encrypted home directory.
