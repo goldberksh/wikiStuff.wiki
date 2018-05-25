@@ -15,8 +15,9 @@
 
 7. Ben - asked for a password solution for mongoDB
 
-8. Backups: [documented here](https://docs.google.com/document/d/1dUPz0ApGVxxiq1I7ggIrX9E7cjadMR0cB2iEv_Qv7Zo/edit#heading=h.mqaycsvzm9yt)
+8. Backups: [Initial discussion documented here](https://docs.google.com/document/d/1dUPz0ApGVxxiq1I7ggIrX9E7cjadMR0cB2iEv_Qv7Zo/edit#heading=h.mqaycsvzm9yt)
 
+   * Base requirement spreadsheet - [here](https://docs.google.com/spreadsheets/d/1DKJYRcNuHcAWvb10GjMo4QQPbGk9o9xDmMHAg-Zumyg/edit#gid=0)
 
 
 Misc:
