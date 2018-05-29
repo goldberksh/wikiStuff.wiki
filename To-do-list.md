@@ -19,13 +19,14 @@
 
    * Base requirement spreadsheet - [here](https://docs.google.com/spreadsheets/d/1DKJYRcNuHcAWvb10GjMo4QQPbGk9o9xDmMHAg-Zumyg/edit#gid=0)
 
+9. Esxi - does it support ldap authentication (to its web interface)
+
 
 Misc:
 
-* Infostructure website https://github.com/berkshiregrey/bg_infrastructure/wiki
+* Infrastructure website https://github.com/berkshiregrey/bg_infrastructure/wiki
 
 * initramfs, boot with static IP and ssh: [link](https://billing.flokinet.is/index.php?rp=%2Fknowledgebase%2F14%2FRemote-unlock-encrypted-LVM.html) - **bote**: example IP is wrong, format is  
 `IP=192.168.0.10::192.168.0.1:255.255.255.0:eugenemdavis.com:eth0 `(hostname is optional).
 
 * TCP port hacks in Bash [link](http://xmodulo.com/tcp-udp-socket-bash-shell.html)
-
